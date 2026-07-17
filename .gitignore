@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+.env
+chroma_db/
+*.db
+reports/
+.plaid_tokens.json
+*.egg-info/
+dist/
+build/
+.DS_Store

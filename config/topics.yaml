@@ -1,0 +1,39 @@
+topics:
+  - name: "LLM Alignment"
+    keywords:
+      - "RLHF"
+      - "constitutional AI"
+      - "preference optimization"
+      - "reward modeling"
+      - "AI safety"
+    sources:
+      - arxiv
+      - semantic_scholar
+      - web
+    schedule: "daily"
+    depth: "deep"
+
+  - name: "Multi-Agent Systems"
+    keywords:
+      - "multi-agent systems"
+      - "agent cooperation"
+      - "tool use"
+      - "agentic AI"
+      - "autonomous agents"
+    sources:
+      - arxiv
+      - semantic_scholar
+    schedule: "weekly"
+    depth: "medium"
+
+  - name: "AI for Drug Discovery"
+    keywords:
+      - "drug discovery"
+      - "molecular generation"
+      - "protein folding"
+      - "AI therapeutics"
+    sources:
+      - arxiv
+      - web
+    schedule: "weekly"
+    depth: "medium"
